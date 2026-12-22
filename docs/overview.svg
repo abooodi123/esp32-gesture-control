@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" aria-label="Motion goes from the wearable to the gateway over UDP; recognized gestures go to the room controller over MQTT" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>Motion goes from the wearable to the gateway over UDP; recognized gestures go to the room controller over MQTT</title><rect x=".5" y=".5" width="859" height="329" rx="10" fill="#fff" stroke="#d1d9e0"/>
+<rect x="25" y="70" width="170" height="90" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="110.0" y="100.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Wearable</text>
+<text x="110.0" y="120.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">CodeCell, ESP32-C3</text>
+<text x="110.0" y="140.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">motion sensor</text>
+<rect x="290" y="40" width="250" height="150" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="415.0" y="120.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="415" y="66" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Gateway</text>
+<text x="415" y="85" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">ESP32-S3</text>
+<rect x="305" y="100" width="105" height="74" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="357.5" y="132.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Core 0</text>
+<text x="357.5" y="152.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">network</text>
+<rect x="420" y="100" width="105" height="74" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="472.5" y="132.0" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">Core 1</text>
+<text x="472.5" y="152.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">gesture model</text>
+<rect x="635" y="70" width="200" height="90" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="735.0" y="100.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Room controller</text>
+<text x="735.0" y="120.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">ESP32-S3</text>
+<text x="735.0" y="140.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">one LED color per command</text>
+<polyline points="195.0,115.0 283.0,115.0" fill="none" stroke="#8c959f" stroke-width="2"/><polygon points="290.0,115.0 281.8,118.7 281.8,111.3" fill="#8c959f"/>
+<text x="242" y="104" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">UDP</text>
+<text x="242" y="121" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400"></text>
+<text x="242" y="134" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">60 Hz</text>
+<rect x="500" y="240" width="160" height="60" rx="8" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="580.0" y="275.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">MQTT broker</text>
+<polyline points="415.0,190.0 415.0,270.0 493.0,270.0" fill="none" stroke="#8c959f" stroke-width="2"/><polygon points="500.0,270.0 491.8,273.7 491.8,266.3" fill="#8c959f"/>
+<text x="405" y="235" font-size="13" fill="#59636e" text-anchor="end" font-weight="400">MQTT over TLS</text>
+<polyline points="660.0,270.0 735.0,270.0 735.0,167.0" fill="none" stroke="#8c959f" stroke-width="2"/><polygon points="735.0,160.0 738.7,168.2 731.3,168.2" fill="#8c959f"/>
+<circle cx="45" cy="222" r="7" fill="#ffffff" stroke="#8c959f"/>
+<text x="62" y="226" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">toggle_light</text>
+<circle cx="45" cy="244" r="7" fill="#1f6feb" stroke="#8c959f"/>
+<text x="62" y="248" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">tv_toggle</text>
+<circle cx="45" cy="266" r="7" fill="#e3b341" stroke="#8c959f"/>
+<text x="62" y="270" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">extra</text>
+<circle cx="45" cy="288" r="7" fill="#cf222e" stroke="#8c959f"/>
+<text x="62" y="292" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">emergency</text>
+<text x="38" y="203" font-size="13" fill="#59636e" text-anchor="start" font-weight="600">Gestures</text>
+</svg>

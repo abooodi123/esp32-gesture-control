@@ -2,12 +2,9 @@
 
 Control a room with hand gestures. A small wearable streams its motion to a gateway, a neural network on the gateway recognizes the gesture, and the matching command goes out over MQTT.
 
-```mermaid
-flowchart LR
-    W[Wearable<br>CodeCell ESP32-C3] -- motion over UDP, 60 Hz --> G[Gateway<br>ESP32-S3]
-    G -- command over MQTT with TLS --> B[MQTT broker]
-    B --> R[Room controller<br>ESP32-S3]
-```
+**Built with:** C++ (Arduino), FreeRTOS, Edge Impulse, MQTT over TLS, UDP, ESP32-S3, ESP32-C3
+
+![Motion goes from the wearable to the gateway over UDP, and commands go to the room controller over MQTT](docs/overview.svg)
 
 | Gesture | MQTT topic | Room controller LED |
 |---|---|---|
