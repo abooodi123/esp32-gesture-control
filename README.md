@@ -4,9 +4,9 @@ Control a room with hand gestures. A small wearable streams its motion to a gate
 
 **Built with:** C++ (Arduino), FreeRTOS, Edge Impulse, MQTT over TLS, UDP, ESP32-S3, ESP32-C3
 
-![Hand gestures with the wearable on the wrist, the gateway log recognizing a gesture, and the room controller LED changing color](docs/demo.gif)
+<img src="docs/demo.webp" width="420" alt="A hand gesture made with the wearable on the wrist, then the room controller LED turning red, followed by a second gesture that turns it yellow">
 
-*Gestures from the wearable and the LED color each command sets on the room controller, seen over a video call. The white LED looks bluish on camera, and pauses are cut. Recorded with an earlier version of the code. [Watch the video](docs/demo.mp4) (no sound).*
+*Two gestures and the LED color each one sets, in real time and without cuts between a gesture and its light. The room controller is seen over a video call. Recorded with an earlier version of the code. [Watch the video](docs/demo.mp4) (no sound).*
 
 ![Motion goes from the wearable to the gateway over UDP, and commands go to the room controller over MQTT](docs/overview.svg)
 
